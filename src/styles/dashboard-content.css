@@ -1,0 +1,1021 @@
+.dashboard-shortcuts,
+.dashboard-data-card {
+  min-height: auto;
+  margin-top: 16px;
+}
+
+.dashboard-shortcut-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.dashboard-shortcut {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid oklch(1 0 0 / 10%);
+  border-radius: 14px;
+  padding: 13px;
+  color: white;
+  text-align: left;
+  background: linear-gradient(145deg, oklch(1 0 0 / 6%), oklch(1 0 0 / 2%));
+  box-shadow: 0 10px 20px -12px oklch(0 0 0 / 70%);
+  cursor: pointer;
+  transition:
+    transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    background 200ms ease;
+}
+
+.dashboard-shortcut:hover {
+  transform: translateY(-2px);
+  border-color: oklch(0.89 0.22 125 / 38%);
+  background: linear-gradient(145deg, oklch(1 0 0 / 10%), oklch(1 0 0 / 4%));
+  box-shadow:
+    0 16px 28px -12px oklch(0 0 0 / 82%),
+    0 0 22px -12px oklch(0.89 0.22 125 / 45%);
+}
+
+.dashboard-shortcut-copy,
+.dashboard-shortcut strong,
+.dashboard-shortcut small {
+  display: block;
+}
+
+.dashboard-shortcut > .dashboard-shortcut-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.dashboard-shortcut > .dashboard-shortcut-copy {
+  min-width: 0;
+}
+
+.dashboard-shortcut-copy strong {
+  font-size: 0.8rem;
+}
+
+.dashboard-shortcut-copy small {
+  margin-top: 4px;
+  color: var(--muted-foreground);
+  font-size: 0.68rem;
+}
+
+.dashboard-data-note {
+  margin-top: 16px;
+  border-top: 1px solid oklch(1 0 0 / 7%);
+  padding-top: 12px;
+  color: var(--muted-foreground);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.dashboard-pending-badge {
+  border: 1px solid oklch(0.78 0.16 85 / 24%);
+  border-radius: 999px;
+  padding: 5px 9px;
+  color: oklch(0.86 0.14 85);
+  background: oklch(0.78 0.16 85 / 8%);
+  font-size: 0.62rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.dashboard-pending-badge.connected {
+  border-color: oklch(0.78 0.16 165 / 28%);
+  color: oklch(0.82 0.15 165);
+  background: oklch(0.78 0.16 165 / 8%);
+}
+
+.dashboard-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.teacher-directory-search {
+  height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid oklch(1 0 0 / 12%);
+  border-radius: 11px;
+  padding: 0 12px;
+  color: var(--muted-foreground);
+  background: linear-gradient(145deg, oklch(1 0 0 / 6%), oklch(1 0 0 / 2%));
+  box-shadow:
+    inset 0 2px 5px oklch(0 0 0 / 28%),
+    0 6px 14px -8px oklch(0 0 0 / 65%);
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.teacher-directory-search:focus-within {
+  color: white;
+  border-color: oklch(0.72 0.14 235 / 50%);
+  box-shadow:
+    inset 0 2px 5px oklch(0 0 0 / 28%),
+    0 0 0 3px oklch(0.72 0.14 235 / 14%);
+}
+
+.teacher-directory-search svg {
+  width: 15px;
+  flex: 0 0 auto;
+}
+
+.teacher-directory-search input {
+  width: 165px;
+  border: 0;
+  outline: 0;
+  color: white;
+  background: transparent;
+  font-size: 0.7rem;
+}
+
+.teacher-directory-search input::placeholder {
+  color: var(--muted-foreground);
+}
+
+.dashboard-action-button {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid oklch(0.76 0.15 235 / 42%);
+  border-radius: 11px;
+  padding: 0 13px;
+  color: white;
+  background: linear-gradient(145deg, oklch(0.52 0.17 278 / 85%), oklch(0.32 0.11 255 / 95%));
+  box-shadow:
+    0 12px 22px -10px oklch(0 0 0 / 80%),
+    inset 0 1px 0 oklch(1 0 0 / 26%),
+    inset 0 -3px 0 oklch(0 0 0 / 32%);
+  cursor: pointer;
+  font-size: 0.72rem;
+  font-weight: 800;
+  transition:
+    transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.dashboard-action-button:hover {
+  transform: translateY(-2px);
+  border-color: oklch(0.89 0.22 125 / 52%);
+  box-shadow:
+    0 16px 26px -10px oklch(0 0 0 / 85%),
+    0 0 20px -8px oklch(0.72 0.15 235 / 55%),
+    inset 0 1px 0 oklch(1 0 0 / 32%),
+    inset 0 -3px 0 oklch(0 0 0 / 36%);
+}
+
+.dashboard-action-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.dashboard-action-button svg {
+  width: 15px;
+  height: 15px;
+}
+
+.dashboard-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 16px;
+  border: 1px solid oklch(1 0 0 / 12%);
+  border-radius: 14px;
+  background: oklch(0.11 0.012 250 / 70%);
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 10%),
+    inset 0 -4px 0 oklch(0 0 0 / 25%),
+    0 14px 30px -14px oklch(0 0 0 / 65%);
+}
+
+.dashboard-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.dashboard-table th {
+  padding: 12px;
+  color: var(--muted-foreground);
+  background: oklch(1 0 0 / 3%);
+  font-size: 0.68rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.dashboard-table td {
+  padding: 0;
+  border-top: 1px solid oklch(1 0 0 / 7%);
+}
+
+.dashboard-data-notice {
+  margin: 14px 0 0;
+  border: 1px solid oklch(0.72 0.18 25 / 30%);
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: oklch(0.84 0.12 25);
+  background: oklch(0.72 0.18 25 / 8%);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.dashboard-person-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.dashboard-person-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid oklch(1 0 0 / 15%);
+  border-radius: 16px;
+  padding: 18px;
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      color-mix(in oklab, var(--tone-a) 18%, transparent),
+      transparent 16rem
+    ),
+    linear-gradient(155deg, oklch(1 0 0 / 8%), oklch(1 0 0 / 2.5%));
+  box-shadow: 0 16px 34px -18px oklch(0 0 0 / 76%);
+  transition:
+    transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.dashboard-person-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: linear-gradient(
+    180deg,
+    var(--tone-a),
+    color-mix(in oklab, var(--tone-a) 12%, transparent)
+  );
+  opacity: 0.9;
+}
+
+.dashboard-person-card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in oklab, var(--tone-a) 44%, transparent);
+  box-shadow:
+    0 22px 42px -16px oklch(0 0 0 / 82%),
+    0 0 32px -14px color-mix(in oklab, var(--tone-a) 74%, transparent);
+}
+
+.dashboard-person-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.dashboard-person-card-header > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.dashboard-person-card-header h4 {
+  overflow-wrap: anywhere;
+  color: white;
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.dashboard-person-card-header > div > span {
+  display: block;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+  color: var(--muted-foreground);
+  font-size: 0.72rem;
+}
+
+.dashboard-person-avatar {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid oklch(1 0 0 / 14%);
+  border-radius: 15px;
+}
+
+.dashboard-person-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dashboard-person-avatar.is-initials {
+  border-color: color-mix(in oklab, var(--tone-a) 45%, transparent);
+  font-size: 0.95rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+.dashboard-person-status {
+  flex: 0 0 auto;
+  max-width: 140px;
+  border: 1px solid color-mix(in oklab, var(--tone-a) 38%, transparent);
+  border-radius: 999px;
+  padding: 6px 11px;
+  color: var(--tone-a);
+  background: color-mix(in oklab, var(--tone-a) 14%, transparent);
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 16%),
+    inset 0 -2px 0 oklch(0 0 0 / 24%),
+    0 6px 14px -8px oklch(0 0 0 / 65%);
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.dashboard-person-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin: 16px 0 14px;
+}
+
+.dashboard-person-details > div {
+  min-width: 0;
+  min-height: 58px;
+  border: 1px solid color-mix(in oklab, var(--tone-a) 24%, transparent);
+  border-radius: 12px;
+  padding: 10px 11px;
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--tone-a) 9%, transparent),
+    oklch(1 0 0 / 2%)
+  );
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 12%),
+    inset 0 -3px 0 oklch(0 0 0 / 24%),
+    0 8px 16px -10px oklch(0 0 0 / 65%);
+}
+
+.dashboard-person-details > div.full-span {
+  grid-column: 1 / -1;
+  min-height: auto;
+  border-color: color-mix(in oklab, var(--tone-a) 35%, transparent);
+  background: color-mix(in oklab, var(--tone-a) 12%, transparent);
+}
+
+.dashboard-person-details > div.full-span dt {
+  font-size: 0.68rem;
+}
+
+.dashboard-person-details > div.full-span dd {
+  font-weight: 600;
+}
+
+.dashboard-person-details dt {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+  color: var(--muted-foreground);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.dashboard-person-details dt .detail-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  stroke-width: 2.6;
+  color: color-mix(in oklab, var(--tone-a) 65%, var(--ink));
+  filter: drop-shadow(0 1px 1px oklch(0 0 0 / 50%))
+    drop-shadow(0 0 4px color-mix(in oklab, var(--tone-a) 50%, transparent));
+  transform: perspective(40px) rotateX(6deg) rotateY(-6deg);
+  transition: 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.dashboard-clock-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  overflow: visible;
+  filter: drop-shadow(0 3px 2px oklch(0 0 0 / 55%))
+    drop-shadow(0 0 5px color-mix(in oklab, var(--tone-a) 58%, transparent));
+  transform: perspective(50px) rotateX(7deg) rotateY(-9deg);
+  transition:
+    transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 220ms ease;
+}
+
+.dashboard-person-details > div:hover .dashboard-clock-icon {
+  transform: perspective(50px) rotateX(-5deg) rotateY(10deg) scale(1.18);
+  filter: drop-shadow(0 4px 3px oklch(0 0 0 / 62%))
+    drop-shadow(0 0 8px color-mix(in oklab, var(--tone-a) 82%, transparent));
+}
+
+.dashboard-person-details > div:hover dt .detail-icon {
+  transform: perspective(40px) rotateX(-4deg) rotateY(8deg) scale(1.15);
+  filter: drop-shadow(0 2px 2px oklch(0 0 0 / 60%))
+    drop-shadow(0 0 6px color-mix(in oklab, var(--tone-a) 70%, transparent));
+}
+
+.dashboard-person-details dd {
+  overflow-wrap: anywhere;
+  color: oklch(0.91 0.012 250);
+  font-size: 0.74rem;
+  line-height: 1.4;
+}
+
+.dashboard-person-action {
+  width: 100%;
+}
+
+.dashboard-person-details[hidden] + .dashboard-person-action {
+  margin-top: 16px;
+}
+
+.dashboard-person-grid.single-column {
+  grid-template-columns: 1fr;
+}
+
+.dashboard-person-grid.teacher-grid .dashboard-person-card {
+  border-color: color-mix(in oklab, var(--signal) 28%, transparent);
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      color-mix(in oklab, var(--signal) 16%, transparent),
+      transparent 18rem
+    ),
+    linear-gradient(155deg, oklch(1 0 0 / 8%), oklch(1 0 0 / 2.5%));
+}
+
+.dashboard-person-grid.teacher-grid .dashboard-person-avatar {
+  width: 56px;
+  height: 56px;
+  border: 2px solid color-mix(in oklab, var(--signal) 50%, oklch(1 0 0 / 16%));
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 4px color-mix(in oklab, var(--signal) 9%, transparent),
+    0 12px 24px -8px oklch(0 0 0 / 60%);
+}
+
+.dashboard-person-grid.teacher-grid .dashboard-person-card-header h4 {
+  font-size: 1.04rem;
+}
+
+.dashboard-person-grid.teacher-grid .dashboard-person-card-header > div > span {
+  color: color-mix(in oklab, var(--signal) 62%, white);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.dashboard-person-grid.schedule-grid {
+  align-items: start;
+}
+
+.dashboard-person-grid.group-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.dashboard-person-grid.group-grid .dashboard-person-card {
+  min-height: 220px;
+  border-radius: 18px;
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      color-mix(in oklab, var(--tone-a) 22%, transparent),
+      transparent 12rem
+    ),
+    linear-gradient(155deg, oklch(1 0 0 / 8%), oklch(1 0 0 / 2.5%));
+}
+
+.dashboard-person-grid.group-grid .dashboard-person-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border-width: 2px;
+  border-color: color-mix(in oklab, var(--tone-a) 55%, oklch(1 0 0 / 16%));
+  box-shadow:
+    0 12px 24px -8px oklch(0 0 0 / 60%),
+    inset 0 1px 0 oklch(1 0 0 / 30%);
+}
+
+.dashboard-person-grid.group-grid .dashboard-person-card-header h4 {
+  font-size: 1rem;
+}
+
+.dashboard-person-grid.group-grid .dashboard-person-status {
+  border-radius: 10px;
+  padding: 7px 9px;
+  white-space: nowrap;
+}
+
+.dashboard-person-grid.group-grid .dashboard-person-details {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 0;
+}
+
+.dashboard-person-grid.group-grid .dashboard-person-details > div.full-span {
+  min-height: 54px;
+  padding: 10px 12px;
+}
+
+.dashboard-person-grid.career-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.dashboard-person-grid.career-grid .dashboard-person-card {
+  min-height: 190px;
+  border-radius: 18px;
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      color-mix(in oklab, var(--tone-a) 22%, transparent),
+      transparent 12rem
+    ),
+    linear-gradient(155deg, oklch(1 0 0 / 8%), oklch(1 0 0 / 2.5%));
+}
+
+.dashboard-person-grid.career-grid .dashboard-person-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  border-width: 2px;
+  border-color: color-mix(in oklab, var(--tone-a) 55%, oklch(1 0 0 / 16%));
+  box-shadow:
+    0 12px 24px -8px oklch(0 0 0 / 60%),
+    inset 0 1px 0 oklch(1 0 0 / 30%);
+  text-shadow: 0 2px 5px oklch(0 0 0 / 45%);
+}
+
+.dashboard-person-grid.career-grid .dashboard-person-card-header h4 {
+  font-size: 1rem;
+}
+
+.dashboard-person-grid.career-grid .dashboard-person-status {
+  border-radius: 10px;
+  padding: 7px 9px;
+  white-space: nowrap;
+}
+
+.dashboard-person-grid.career-grid .dashboard-person-details {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 0;
+}
+
+.dashboard-person-grid.schedule-grid .dashboard-person-card {
+  padding: 22px;
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 92% 5%,
+      color-mix(in oklab, var(--tone-a) 20%, transparent),
+      transparent 14rem
+    ),
+    linear-gradient(155deg, oklch(1 0 0 / 8.5%), oklch(1 0 0 / 2.5%));
+}
+
+.dashboard-person-grid.schedule-grid .dashboard-person-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border-width: 2px;
+  border-color: color-mix(in oklab, var(--tone-a) 58%, oklch(1 0 0 / 18%));
+  box-shadow:
+    0 0 0 4px color-mix(in oklab, var(--tone-a) 10%, transparent),
+    0 14px 26px -8px oklch(0 0 0 / 65%),
+    inset 0 1px 0 oklch(1 0 0 / 30%);
+}
+
+.dashboard-person-grid.schedule-grid .dashboard-person-card-header h4 {
+  font-size: 1.04rem;
+  letter-spacing: -0.01em;
+}
+
+.dashboard-person-grid.schedule-grid .dashboard-person-status {
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+
+.schedule-collapsed-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.schedule-collapsed-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid color-mix(in oklab, var(--tone-a) 28%, transparent);
+  border-radius: 10px;
+  padding: 6px 10px;
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--tone-a) 12%, transparent),
+    oklch(1 0 0 / 3%)
+  );
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 14%),
+    inset 0 -2px 0 oklch(0 0 0 / 26%),
+    0 6px 14px -8px oklch(0 0 0 / 60%);
+  font-size: 0.68rem;
+}
+
+.schedule-collapsed-chip strong {
+  color: white;
+  font-weight: 800;
+}
+
+.schedule-collapsed-chip small {
+  color: var(--tone-a);
+  font-weight: 800;
+}
+
+.schedule-groups-stack {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.schedule-groups-stack[hidden] {
+  display: none;
+}
+
+.schedule-group-block {
+  display: grid;
+  gap: 12px;
+  border: 1px solid oklch(1 0 0 / 10%);
+  border-radius: 16px;
+  padding: 14px;
+  background: linear-gradient(150deg, oklch(0.16 0.02 255 / 72%), oklch(0.11 0.012 250 / 82%));
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 12%),
+    inset 0 -4px 0 oklch(0 0 0 / 28%),
+    0 12px 24px -12px oklch(0 0 0 / 68%);
+}
+
+.schedule-group-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid oklch(1 0 0 / 8%);
+}
+
+.schedule-group-banner-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.schedule-group-icon {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in oklab, var(--tone-a) 40%, transparent);
+  border-radius: 10px;
+  color: var(--tone-a);
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--tone-a) 18%, transparent),
+    oklch(1 0 0 / 4%)
+  );
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 20%),
+    inset 0 -3px 0 oklch(0 0 0 / 28%),
+    0 8px 14px -8px oklch(0 0 0 / 70%);
+}
+
+.schedule-group-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.schedule-group-banner-main strong,
+.schedule-group-banner-main span {
+  display: block;
+}
+
+.schedule-group-banner-main strong {
+  color: white;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.schedule-group-banner-main span {
+  margin-top: 2px;
+  color: var(--muted-foreground);
+  font-size: 0.68rem;
+}
+
+.schedule-group-count {
+  flex: 0 0 auto;
+  border: 1px solid oklch(1 0 0 / 12%);
+  border-radius: 999px;
+  padding: 5px 10px;
+  color: oklch(0.9 0.015 250);
+  background: oklch(1 0 0 / 6%);
+  box-shadow: inset 0 1px 0 oklch(1 0 0 / 12%);
+  font-size: 0.64rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.schedule-slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+  gap: 10px;
+}
+
+.schedule-slot-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid color-mix(in oklab, var(--tone-a) 26%, transparent);
+  border-radius: 13px;
+  padding: 12px;
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--tone-a) 11%, transparent),
+    oklch(1 0 0 / 2.5%)
+  );
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 16%),
+    inset 0 -4px 0 oklch(0 0 0 / 28%),
+    0 10px 18px -10px oklch(0 0 0 / 72%);
+  transition:
+    transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.schedule-slot-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in oklab, var(--tone-a) 50%, transparent);
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 24%),
+    inset 0 -4px 0 oklch(0 0 0 / 32%),
+    0 14px 24px -10px oklch(0 0 0 / 82%);
+}
+
+.schedule-slot-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.schedule-weekday-badge {
+  border: 1px solid oklch(0.89 0.22 125 / 35%);
+  border-radius: 7px;
+  padding: 3px 8px;
+  color: oklch(0.89 0.22 125);
+  background: oklch(0.89 0.22 125 / 11%);
+  font-size: 0.61rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.schedule-slot-subject {
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.schedule-time-pill {
+  width: fit-content;
+  margin-top: auto;
+  border: 1px solid color-mix(in oklab, var(--tone-a) 32%, transparent);
+  border-radius: 999px;
+  padding: 4px 9px;
+  color: var(--tone-a);
+  background: color-mix(in oklab, var(--tone-a) 12%, transparent);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.schedule-empty-slots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px dashed oklch(1 0 0 / 12%);
+  border-radius: 12px;
+  padding: 12px;
+  color: var(--muted-foreground);
+  font-size: 0.72rem;
+}
+
+.schedule-empty-slots svg {
+  width: 15px;
+  height: 15px;
+}
+
+.dashboard-settings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.dashboard-setting-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border: 1px solid oklch(1 0 0 / 12%);
+  border-radius: 15px;
+  padding: 16px;
+  background: linear-gradient(150deg, oklch(1 0 0 / 7%), oklch(1 0 0 / 2.5%));
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 16%),
+    inset 0 -4px 0 oklch(0 0 0 / 26%),
+    0 14px 26px -12px oklch(0 0 0 / 70%);
+}
+
+.dashboard-setting-card strong,
+.dashboard-setting-card span {
+  display: block;
+}
+
+.dashboard-setting-card strong {
+  color: white;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.dashboard-setting-card span {
+  margin-top: 4px;
+  color: var(--muted-foreground);
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+
+.dashboard-person-bell {
+  position: relative;
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 1px solid oklch(0.65 0.2 25 / 40%);
+  border-radius: 10px;
+  color: oklch(0.79 0.17 25);
+  background: oklch(0.65 0.2 25 / 12%);
+}
+
+.dashboard-person-bell svg {
+  width: 15px;
+  height: 15px;
+}
+
+.dashboard-person-bell-count {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  padding: 0 4px;
+  color: white;
+  background: oklch(0.62 0.23 20);
+  font-size: 0.58rem;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow: 0 2px 8px oklch(0 0 0 / 45%);
+}
+
+.dashboard-person-details[hidden] {
+  display: none;
+}
+
+.dashboard-person-toggle {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in oklab, var(--tone-a) 36%, transparent);
+  border-radius: 10px;
+  color: var(--tone-a);
+  background: linear-gradient(
+    145deg,
+    color-mix(in oklab, var(--tone-a) 16%, transparent),
+    oklch(1 0 0 / 3%)
+  );
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 18%),
+    inset 0 -3px 0 oklch(0 0 0 / 28%),
+    0 8px 14px -8px oklch(0 0 0 / 70%);
+  cursor: pointer;
+  transition:
+    transform 180ms ease,
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.dashboard-person-toggle:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in oklab, var(--tone-a) 52%, transparent);
+  background: color-mix(in oklab, var(--tone-a) 22%, transparent);
+}
+
+.dashboard-person-toggle svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.dashboard-person-toggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.dashboard-empty-state {
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+}
+
+.dashboard-empty-state strong {
+  color: white;
+  font-size: 0.82rem;
+}
+
+.dashboard-empty-state > span {
+  max-width: 480px;
+  color: var(--muted-foreground);
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+.dashboard-settings-state {
+  min-height: 250px;
+}
+
+.dashboard-error-state strong {
+  color: oklch(0.78 0.18 25);
+}
+
+.teacher-form-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: oklch(0 0 0 / 72%);
+  backdrop-filter: blur(7px);
+}
+
+.teacher-form-dialog {
+  width: min(760px, 100%);
+  max-height: min(92dvh, 900px);
+  overflow-y: auto;
+  border: 1px solid oklch(1 0 0 / 12%);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 100% 0, oklch(0.5 0.14 285 / 18%), transparent 22rem),
+    linear-gradient(145deg, oklch(0.17 0.025 270), oklch(0.12 0.012 250));
+  box-shadow: 0 30px 90px oklch(0 0 0 / 65%);
+}
+
+.student-credential-dialog {
+  width: min(1180px, 100%);
+}
+

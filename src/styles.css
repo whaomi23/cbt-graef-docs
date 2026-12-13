@@ -1,0 +1,16 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * Keep every @import in this top block. Web fonts load via <link> in src/routes/__root.tsx.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@import "./styles/foundation.css";
+@import "./styles/authentication.css";
+@import "./styles/dashboard-shell.css";
+@import "./styles/dashboard-content.css";
+@import "./styles/credential-forms.css";
+@import "./styles/responsive.css";
+@import "./styles/auth-loader.css";
+@import "./styles/overview-charts.css";

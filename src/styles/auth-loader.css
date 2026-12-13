@@ -1,0 +1,113 @@
+@keyframes progress-x {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes auth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes auth-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scaleX(0.92);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scaleX(1);
+  }
+}
+
+/* Auth session loader */
+.auth-loader-screen {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 42%, oklch(0.54 0.2 295 / 22%), transparent 26rem),
+    radial-gradient(circle at 50% 58%, oklch(0.89 0.22 125 / 12%), transparent 22rem),
+    linear-gradient(135deg, oklch(0.1 0.02 260), oklch(0.15 0.015 245));
+}
+
+.auth-loader-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 28px 34px;
+  border: 1px solid oklch(0.68 0.2 295 / 32%);
+  border-radius: 26px;
+  background: linear-gradient(145deg, oklch(0.18 0.03 270 / 92%), oklch(0.11 0.015 250 / 95%));
+  box-shadow:
+    0 28px 64px -20px oklch(0 0 0 / 88%),
+    0 0 42px -18px oklch(0.62 0.22 295 / 45%),
+    inset 0 1px 0 oklch(1 0 0 / 16%),
+    inset 0 -5px 0 oklch(0 0 0 / 32%);
+  backdrop-filter: blur(18px);
+}
+
+.auth-loader-emblem {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-items: center;
+}
+
+.auth-loader-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3.5px solid oklch(1 0 0 / 10%);
+  border-top-color: oklch(0.89 0.22 125);
+  border-right-color: oklch(0.62 0.24 295);
+  box-shadow:
+    0 0 28px -4px oklch(0.62 0.24 295 / 60%),
+    0 0 18px -4px oklch(0.89 0.22 125 / 50%);
+  animation: auth-spin 860ms linear infinite;
+}
+
+.auth-loader-image {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid oklch(0.89 0.22 125 / 45%);
+  box-shadow:
+    0 12px 26px oklch(0 0 0 / 72%),
+    inset 0 1px 0 oklch(1 0 0 / 30%);
+}
+
+.auth-loader-bars {
+  display: grid;
+  gap: 6px;
+  width: 112px;
+}
+
+.auth-loader-bars i {
+  display: block;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, oklch(1 0 0 / 16%), oklch(0.89 0.22 125 / 38%));
+  animation: auth-pulse 1.2s ease-in-out infinite;
+}
+
+.auth-loader-bars i:nth-child(2) {
+  width: 78%;
+  margin: 0 auto;
+  animation-delay: 140ms;
+}
+
+.auth-loader-bars i:nth-child(3) {
+  width: 56%;
+  margin: 0 auto;
+  animation-delay: 280ms;
+}
+
